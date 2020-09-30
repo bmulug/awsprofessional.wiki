@@ -24,9 +24,6 @@ Learn :
 
 Must do : 
 * 15 free questions to test first : https://www.whizlabs.com/aws-solutions-architect-professional/
-* https://www.youtube.com/playlist?list=PLZIwYQijkgXZDlpMPKhcYqBglcqgsn8YZ
-* https://d1.awsstatic.com/whitepapers/Storage/aws-storage-options.pdf
-* All white papers listed here : https://jayendrapatil.com/
 * AWS Organizations, 
 * Managing organizational units (OU)
 * Service control policies
@@ -42,6 +39,24 @@ Must do :
 * AWS Config
 * AWS Application discovery service
 * Cloud migration
+* BGP route propagation and VPC route priority
+* Direct Connect and VPN
+* Redshift
+* EMR, Hadoop, Spark
+* Active Directory integrations in hybrid cloud/onprem networks
+* DNS in hybrid cloud/onprem networks
+* VPC peering strategies
+* Multi-account access strategies
+* Deployment strategies
+* Disaster recovery strategies
+* Migration strategies
+* Patterns for high availability
+
+Good reads
+* https://read.acloud.guru/why-and-how-do-we-build-a-multi-region-active-active-architecture-6d81acb7d208
+* https://www.youtube.com/playlist?list=PLZIwYQijkgXZDlpMPKhcYqBglcqgsn8YZ
+* https://d1.awsstatic.com/whitepapers/Storage/aws-storage-options.pdf
+* All white papers listed here : https://jayendrapatil.com/
 
 Try courses 
 * Scott Pletcher’s, A Cloud Guru course, weighing in at a light nine hours
