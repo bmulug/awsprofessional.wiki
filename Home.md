@@ -68,3 +68,6 @@ Try courses
 
 Notes
 * https://devopstar.com/2020/02/24/certified-solutions-architect-professional-notes
+* https://zugdud.io/index.php/2017/10/15/reflections-on-completing-all-7-aws-certifications/index.html
+* https://medium.com/@talhaocakci/how-to-pass-aws-solutions-architect-professional-exam-87bebfdae86f
+* https://medium.com/datamindedbe/hooray-im-an-aws-certified-pro-architect-now-what-89f4d8b22596
