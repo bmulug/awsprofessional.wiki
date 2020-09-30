@@ -31,3 +31,6 @@ Try courses
 * Scott Pletcher’s, A Cloud Guru course, weighing in at a light nine hours
 * https://www.udemy.com/course/aws-solutions-architect-professional/
 * Practice exam: https://www.udemy.com/aws-solutions-architect-professional-practice-exams-2018/?couponCode=TUTORIALSDOJO_G1
+* Udemy AWS Certified Solutions Architect–Professional : Real Tests  Get Certified
+* Udemy AWS Certified Solutions Architect Professional Practice Exam Jon Bosco
+* Ultimate AWS Certified Solutions Architect Professional 2020 Stephane
