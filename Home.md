@@ -71,3 +71,9 @@ Notes
 * https://zugdud.io/index.php/2017/10/15/reflections-on-completing-all-7-aws-certifications/index.html
 * https://medium.com/@talhaocakci/how-to-pass-aws-solutions-architect-professional-exam-87bebfdae86f
 * https://medium.com/datamindedbe/hooray-im-an-aws-certified-pro-architect-now-what-89f4d8b22596
+* Cloud Migration : https://aws.amazon.com/cloud-migration/
+* AWS Organizations & SCP: https://aws.amazon.com/organizations/getting-started/
+* SCP vs IAM Policy: https://aws.amazon.com/premiumsupport/knowledge-center/iam-policy-service-control-policy/
+* AWS Systems Manager: https://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-systems-manager.html
+* Serverless: https://aws.amazon.com/serverless/Access Management: https://docs.amazonaws.cn/en_us/IAM/latest/UserGuide/access.html
+* Web application hosting in AWS: https://d0.awsstatic.com/whitepapers/aws-web-hosting-best-practices.pdf
