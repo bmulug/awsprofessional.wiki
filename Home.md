@@ -60,6 +60,7 @@ Try courses
 * Ultimate AWS Certified Solutions Architect Professional 2020 Stephane
 
 Good reads
+* Very good MY AWS architecture series : https://www.youtube.com/results?search_query=my+aws+architecture
 * https://read.acloud.guru/why-and-how-do-we-build-a-multi-region-active-active-architecture-6d81acb7d208
 * https://www.youtube.com/playlist?list=PLZIwYQijkgXZDlpMPKhcYqBglcqgsn8YZ
 * https://d1.awsstatic.com/whitepapers/Storage/aws-storage-options.pdf
