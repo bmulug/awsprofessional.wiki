@@ -27,6 +27,7 @@ Must do :
 * AWS Application discovery service
 * Cloud migration
 
-Try courses : Scott Pletcher’s, A Cloud Guru course, weighing in at a light nine hours
-https://www.udemy.com/course/aws-solutions-architect-professional/
-Practice exam: https://www.udemy.com/aws-solutions-architect-professional-practice-exams-2018/?couponCode=TUTORIALSDOJO_G1
+Try courses 
+* Scott Pletcher’s, A Cloud Guru course, weighing in at a light nine hours
+* https://www.udemy.com/course/aws-solutions-architect-professional/
+* Practice exam: https://www.udemy.com/aws-solutions-architect-professional-practice-exams-2018/?couponCode=TUTORIALSDOJO_G1
