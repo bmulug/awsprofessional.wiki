@@ -12,6 +12,7 @@ Learn :
 * Continuous Improvement for Existing Solutions
 
 Must do : 
+* 15 free questions to test first : https://www.whizlabs.com/aws-solutions-architect-professional/
 * https://www.youtube.com/playlist?list=PLZIwYQijkgXZDlpMPKhcYqBglcqgsn8YZ
 * https://d1.awsstatic.com/whitepapers/Storage/aws-storage-options.pdf
 * All white papers listed here : https://jayendrapatil.com/
