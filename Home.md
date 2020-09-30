@@ -1,5 +1,9 @@
 https://www.aws.training/Details/eLearning?id=34737
 
+Objective : suggest the best possible, but at the same time the most feasible, cloud computing solution to the given problem
+
+* 75 Questions in 3 hours ; Make use of 50% coupon , one free practice test
+
 Learn : 
 * Design for Organizational complexity
 * Design for New Solutions
