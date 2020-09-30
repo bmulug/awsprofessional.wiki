@@ -17,10 +17,9 @@ Pre requisites:
 
 Learn : 
 * Design for Organizational complexity
-* Design for New Solutions
+* Design for New Solutions & Continuous Improvement for Existing Solutions . (29% THE IMPORTANT)
 * Migration Planning
 * Cost Control
-* Continuous Improvement for Existing Solutions
 
 Must do : 
 * 15 free questions to test first : https://www.whizlabs.com/aws-solutions-architect-professional/
