@@ -2,7 +2,18 @@ https://www.aws.training/Details/eLearning?id=34737
 
 Objective : suggest the best possible, but at the same time the most feasible, cloud computing solution to the given problem
 
-* 75 Questions in 3 hours ; Make use of 50% coupon , one free practice test
+* 75 Questions in 3 hours passing score 75% ; Make use of 50% coupon , one free practice test from AWS
+* As for the questions that come in the exam, unfortunately, most of the time there is no wrong answer. There is one answer that is better than the others
+
+Pre requisites:
+* Gained the AWS Certified Solutions Architect – Associate certification, or have an equivalent level of knowledge
+* Familiarity with a scripting language
+* Familiarity with Windows and Linux environments
+* Familiarity with AWS CLI, AWS APIs, AWS CloudFormation templates, the AWS Billing Console, and the AWS Management Console
+* Explain and apply the five pillars of the AWS Well-Architected Framework
+* Map business objectives to application/architecture requirements
+* Design a hybrid architecture using key AWS technologies (e.g., VPN, AWS Direct Connect)
+* Architect a continuous integration and deployment process
 
 Learn : 
 * Design for Organizational complexity
@@ -39,3 +50,6 @@ Try courses
 * Udemy AWS Certified Solutions Architect–Professional : Real Tests  Get Certified
 * Udemy AWS Certified Solutions Architect Professional Practice Exam Jon Bosco
 * Ultimate AWS Certified Solutions Architect Professional 2020 Stephane
+
+Notes
+* https://devopstar.com/2020/02/24/certified-solutions-architect-professional-notes
