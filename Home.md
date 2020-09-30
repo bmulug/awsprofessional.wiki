@@ -51,12 +51,6 @@ Must do :
 * Migration strategies
 * Patterns for high availability
 
-Good reads
-* https://read.acloud.guru/why-and-how-do-we-build-a-multi-region-active-active-architecture-6d81acb7d208
-* https://www.youtube.com/playlist?list=PLZIwYQijkgXZDlpMPKhcYqBglcqgsn8YZ
-* https://d1.awsstatic.com/whitepapers/Storage/aws-storage-options.pdf
-* All white papers listed here : https://jayendrapatil.com/
-
 Try courses 
 * Scott Pletcher’s, A Cloud Guru course, weighing in at a light nine hours
 * https://www.udemy.com/course/aws-solutions-architect-professional/
@@ -65,7 +59,12 @@ Try courses
 * Udemy AWS Certified Solutions Architect Professional Practice Exam Jon Bosco
 * Ultimate AWS Certified Solutions Architect Professional 2020 Stephane
 
-Notes
+Good reads
+* https://read.acloud.guru/why-and-how-do-we-build-a-multi-region-active-active-architecture-6d81acb7d208
+* https://www.youtube.com/playlist?list=PLZIwYQijkgXZDlpMPKhcYqBglcqgsn8YZ
+* https://d1.awsstatic.com/whitepapers/Storage/aws-storage-options.pdf
+* All white papers listed here : https://jayendrapatil.com/
+* http://highscalability.com/blog/2016/1/11/a-beginners-guide-to-scaling-to-11-million-users-on-amazons.html
 * https://devopstar.com/2020/02/24/certified-solutions-architect-professional-notes
 * https://zugdud.io/index.php/2017/10/15/reflections-on-completing-all-7-aws-certifications/index.html
 * https://medium.com/@talhaocakci/how-to-pass-aws-solutions-architect-professional-exam-87bebfdae86f
