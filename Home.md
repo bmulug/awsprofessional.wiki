@@ -22,8 +22,8 @@ Learn :
 * Cost Control
 
 Must do : 
-* 15 free questions to test first : https://www.whizlabs.com/aws-solutions-architect-professional/
-* AWS Organizations, 
+* 15 free questions: https://www.whizlabs.com/aws-solutions-architect-professional/
+* AWS Organizations : https://docs.aws.amazon.com
 * Managing organizational units (OU)
 * Service control policies
 * Difference between SCP vs IAM Policy 
