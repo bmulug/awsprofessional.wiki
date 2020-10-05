@@ -50,6 +50,7 @@ Must do :
 * Disaster recovery strategies
 * Migration strategies
 * Patterns for high availability
+* https://docs.aws.amazon.com/managed-blockchain/latest/managementguide/get-started-joint-channel.html
 
 Try courses 
 * Scott Pletcher’s, A Cloud Guru course, weighing in at a light nine hours
