@@ -79,3 +79,12 @@ Good reads
 * AWS Systems Manager: https://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-systems-manager.html
 * Serverless: https://aws.amazon.com/serverless/Access Management: https://docs.amazonaws.cn/en_us/IAM/latest/UserGuide/access.html
 * Web application hosting in AWS: https://d0.awsstatic.com/whitepapers/aws-web-hosting-best-practices.pdf
+
+
+
+
+* https://aws.amazon.com/premiumsupport/knowledge-center/public-load-balancer-private-ec2/
+
+
+Others
+* https://docs.aws.amazon.com/textract/latest/dg/other-examples.html
