@@ -85,6 +85,12 @@ Good reads
 
 * https://aws.amazon.com/premiumsupport/knowledge-center/public-load-balancer-private-ec2/
 
-
+* https://docs.aws.amazon.com/whitepapers/latest/introduction-aws-security/welcome.html?secd_mp2
+* https://d0.awsstatic.com/whitepapers/architecture/AWS_Well-Architected_Framework.pdf
+* https://d1.awsstatic.com/whitepapers/DevOps/practicing-continuous-integration-continuous-delivery-on-AWS.pdf
+* https://d1.awsstatic.com/whitepapers/microservices-on-aws.pdf
+* https://d1.awsstatic.com/whitepapers/Security/AWS_Security_Whitepaper.pdf
+* https://d1.awsstatic.com/whitepapers/aws-security-whitepaper.pdf
+* https://www.wellarchitectedlabs.com/
 Others
 * https://docs.aws.amazon.com/textract/latest/dg/other-examples.html
