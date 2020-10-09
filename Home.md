@@ -1,15 +1,10 @@
-https://www.aws.training/Details/eLearning?id=34737
-
 Objective : suggest the best possible, but at the same time the most feasible, cloud computing solution to the given problem
-
 * 75 Questions in 3 hours passing score 75%
 * Make use of 50% coupon
-* DONE : one free practice test from AWS
 * As for the questions that come in the exam, unfortunately, most of the time there is no wrong answer. 
 * There is one answer that is better than the others
 
 Pre requisites:
-* Gained the AWS Certified Solutions Architect – Associate certification, or have an equivalent level of knowledge
 * Familiarity with a scripting language
 * Familiarity with Windows and Linux environments
 * Familiarity with AWS CLI, AWS APIs, AWS CloudFormation templates, the AWS Billing Console, and the AWS Management Console
@@ -18,6 +13,15 @@ Pre requisites:
 * Design a hybrid architecture using key AWS technologies (e.g., VPN, AWS Direct Connect)
 * Architect a continuous integration and deployment process
 
+
+Week 1 :
+* https://www.aws.training/Details/eLearning?id=34737
+* https://aws.amazon.com/organizations/getting-started/
+* DONE : one free practice test from AWS
+* 15 free questions: https://www.whizlabs.com/aws-solutions-architect-professional/
+
+
+
 Learn : 
 * Design for Organizational complexity
 * Design for New Solutions & Continuous Improvement for Existing Solutions . (29% THE IMPORTANT)
@@ -25,7 +29,7 @@ Learn :
 * Cost Control
 
 Must do : 
-* 15 free questions: https://www.whizlabs.com/aws-solutions-architect-professional/
+
 * AWS Organizations : https://docs.aws.amazon.com
 * Managing organizational units (OU)
 * Service control policies
