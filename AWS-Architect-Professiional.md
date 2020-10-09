@@ -65,7 +65,6 @@
 ## Good reads
 * http://highscalability.com/blog/2016/1/11/a-beginners-guide-to-scaling-to-11-million-users-on-amazons.html
 * Very good MY AWS architecture series : https://www.youtube.com/results?search_query=my+aws+architecture
-* All white papers listed here : https://jayendrapatil.com/
 * https://www.wellarchitectedlabs.com/
 * Not to miss details: https://aws.amazon.com/getting-started/hands-on/
 * https://www.youtube.com/playlist?list=PLZIwYQijkgXZDlpMPKhcYqBglcqgsn8YZ
@@ -75,6 +74,7 @@
 * https://medium.com/@talhaocakci/how-to-pass-aws-solutions-architect-professional-exam-87bebfdae86f
 * https://medium.com/datamindedbe/hooray-im-an-aws-certified-pro-architect-now-what-89f4d8b22596
 * Cloud Migration : https://aws.amazon.com/cloud-migration/
+* All white papers listed here : https://jayendrapatil.com/
 ***
 ## White papers
 * https://d1.awsstatic.com/whitepapers/Storage/aws-storage-options.pdf
