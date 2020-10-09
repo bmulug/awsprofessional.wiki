@@ -92,3 +92,6 @@
 * Web application hosting in AWS: https://d0.awsstatic.com/whitepapers/aws-web-hosting-best-practices.pdf
 * https://aws.amazon.com/premiumsupport/knowledge-center/public-load-balancer-private-ec2/
 * https://docs.aws.amazon.com/textract/latest/dg/other-examples.html
+***
+## Other useful stuff
+* https://pages.awscloud.com/aws-summit-online.html
