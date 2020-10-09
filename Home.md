@@ -19,14 +19,14 @@ Pre requisites:
 * Cost Control
 
 Week 1 :
-* DONE : https://www.aws.training/Details/eLearning?id=34737
-* DONE : one free practice test from AWS
-* DONE : 15 free questions: https://www.whizlabs.com/aws-solutions-architect-professional/
-* AWS Organizations : 
-* * https://aws.amazon.com/organizations/getting-started/
-* * Managing organizational units (OU)
-* * Service control policies
-* * Difference between SCP vs IAM Policy 
+1. * DONE : https://www.aws.training/Details/eLearning?id=34737
+1. * DONE : one free practice test from AWS
+1. * DONE : 15 free questions: https://www.whizlabs.com/aws-solutions-architect-professional/
+1. * AWS Organizations : 
+1. * * https://aws.amazon.com/organizations/getting-started/
+1. * * Managing organizational units (OU)
+1. * * Service control policies
+1. * * Difference between SCP vs IAM Policy 
 
 Week 2: 
 * https://docs.aws.amazon.com
