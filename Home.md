@@ -1,9 +1,10 @@
+
 * Objective : suggest the best possible, but at the same time the most feasible, cloud computing solution to the given problem
 * 75 Questions in 3 hours passing score 75%
 * Make use of 50% coupon
 * As for the questions that come in the exam, unfortunately, most of the time there is no wrong answer. 
 * There is one answer that is better than the others
-
+***
 Pre requisites:
 * Familiarity with a scripting language
 * Familiarity with Windows and Linux environments
@@ -16,7 +17,7 @@ Pre requisites:
 * Design for New Solutions & Continuous Improvement for Existing Solutions . (29% THE IMPORTANT)
 * Migration Planning
 * Cost Control
-
+***
 Week 1 :
 1. DONE : https://www.aws.training/Details/eLearning?id=34737
 1. DONE : one free practice test from AWS
@@ -27,7 +28,7 @@ Week 1 :
 1. * Difference between SCP vs IAM Policy 
 1. * SCP vs IAM Policy: https://aws.amazon.com/premiumsupport/knowledge-center/iam-policy-service-control-policy/
 
-
+***
 Week 2: 
 * https://docs.aws.amazon.com
 * Cross-Region Disaster Recovery 
@@ -54,13 +55,13 @@ Week 2:
 * Migration strategies
 * Patterns for high availability
 * https://docs.aws.amazon.com/managed-blockchain/latest/managementguide/get-started-joint-channel.html
-
+***
 Try courses 
 * https://www.udemy.com/course/aws-solutions-architect-professional/
 * Practice exam: https://www.udemy.com/aws-solutions-architect-professional-practice-exams-2018/?couponCode=TUTORIALSDOJO_G1
 * Udemy AWS Certified Solutions Architect–Professional : Real Tests  Get Certified
 * Ultimate AWS Certified Solutions Architect Professional 2020 Stephane
-
+***
 Good reads
 * Very good MY AWS architecture series : https://www.youtube.com/results?search_query=my+aws+architecture
 * All white papers listed here : https://jayendrapatil.com/
