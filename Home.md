@@ -2,8 +2,11 @@ https://www.aws.training/Details/eLearning?id=34737
 
 Objective : suggest the best possible, but at the same time the most feasible, cloud computing solution to the given problem
 
-* 75 Questions in 3 hours passing score 75% ; Make use of 50% coupon , one free practice test from AWS
-* As for the questions that come in the exam, unfortunately, most of the time there is no wrong answer. There is one answer that is better than the others
+* 75 Questions in 3 hours passing score 75%
+* Make use of 50% coupon
+* DONE : one free practice test from AWS
+* As for the questions that come in the exam, unfortunately, most of the time there is no wrong answer. 
+* There is one answer that is better than the others
 
 Pre requisites:
 * Gained the AWS Certified Solutions Architect – Associate certification, or have an equivalent level of knowledge
@@ -53,11 +56,9 @@ Must do :
 * https://docs.aws.amazon.com/managed-blockchain/latest/managementguide/get-started-joint-channel.html
 
 Try courses 
-* Scott Pletcher’s, A Cloud Guru course, weighing in at a light nine hours
 * https://www.udemy.com/course/aws-solutions-architect-professional/
 * Practice exam: https://www.udemy.com/aws-solutions-architect-professional-practice-exams-2018/?couponCode=TUTORIALSDOJO_G1
 * Udemy AWS Certified Solutions Architect–Professional : Real Tests  Get Certified
-* Udemy AWS Certified Solutions Architect Professional Practice Exam Jon Bosco
 * Ultimate AWS Certified Solutions Architect Professional 2020 Stephane
 
 Good reads
@@ -81,10 +82,7 @@ Good reads
 * Web application hosting in AWS: https://d0.awsstatic.com/whitepapers/aws-web-hosting-best-practices.pdf
 
 
-
-
 * https://aws.amazon.com/premiumsupport/knowledge-center/public-load-balancer-private-ec2/
-
 * https://docs.aws.amazon.com/whitepapers/latest/introduction-aws-security/welcome.html?secd_mp2
 * https://d0.awsstatic.com/whitepapers/architecture/AWS_Well-Architected_Framework.pdf
 * https://d1.awsstatic.com/whitepapers/DevOps/practicing-continuous-integration-continuous-delivery-on-AWS.pdf
