@@ -13,27 +13,24 @@ Pre requisites:
 * Design a hybrid architecture using key AWS technologies (e.g., VPN, AWS Direct Connect)
 * Architect a continuous integration and deployment process
 
-
-Week 1 :
-* https://www.aws.training/Details/eLearning?id=34737
-* https://aws.amazon.com/organizations/getting-started/
-* DONE : one free practice test from AWS
-* 15 free questions: https://www.whizlabs.com/aws-solutions-architect-professional/
-
-
-
-Learn : 
 * Design for Organizational complexity
 * Design for New Solutions & Continuous Improvement for Existing Solutions . (29% THE IMPORTANT)
 * Migration Planning
 * Cost Control
 
-Must do : 
+Week 1 :
+* https://www.aws.training/Details/eLearning?id=34737
+* DONE : one free practice test from AWS
+* 15 free questions: https://www.whizlabs.com/aws-solutions-architect-professional/
+* AWS Organizations : 
+* > https://aws.amazon.com/organizations/getting-started/
+* > Managing organizational units (OU)
+* > Service control policies
+* > Difference between SCP vs IAM Policy 
 
-* AWS Organizations : https://docs.aws.amazon.com
-* Managing organizational units (OU)
-* Service control policies
-* Difference between SCP vs IAM Policy 
+
+Week 2: 
+* https://docs.aws.amazon.com
 * Cross-Region Disaster Recovery 
 * AWS Server less Application Model (AWS SAM)
 * AWS Server Migration Service (SMS)
