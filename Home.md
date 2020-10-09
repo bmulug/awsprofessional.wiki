@@ -1,4 +1,4 @@
-* * Objective : suggest the best possible, but at the same time the most feasible, cloud computing solution to the given problem
+* Objective : suggest the best possible, but at the same time the most feasible, cloud computing solution to the given problem
 * 75 Questions in 3 hours passing score 75%
 * Make use of 50% coupon
 * As for the questions that come in the exam, unfortunately, most of the time there is no wrong answer. 
